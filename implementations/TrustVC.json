@@ -8,7 +8,7 @@
       "supports": {
         "vc": ["2.0"]
       },
-      "tags": ["vc2.0", "ecdsa-sd-2023"],
+      "tags": ["vc2.0", "EnvelopingProof", "ecdsa-sd-2023"],
       "supportedEcdsaKeyTypes": ["P-256"]
     }
   ],
@@ -19,7 +19,18 @@
       "supports": {
         "vc": ["2.0"]
       },
-      "tags": ["vc2.0", "ecdsa-sd-2023"],
+      "tags": ["vc2.0", "EnvelopingProof", "ecdsa-sd-2023"],
+      "supportedEcdsaKeyTypes": ["P-256"]
+    }
+  ],
+  "vpVerifiers": [
+    {
+      "id": "did:web:trustvc.github.io:did:1",
+      "endpoint": "https://w3ctest.dev.trustvc.tech/credentials/imda/presentations/verify",
+      "supports": {
+        "vc": ["2.0"]
+      },
+      "tags": ["vc2.0", "EnvelopingProof", "ecdsa-sd-2023"],
       "supportedEcdsaKeyTypes": ["P-256"]
     }
   ]
